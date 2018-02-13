@@ -6,3 +6,4 @@ By using an off-peak modulation frequency it is possible to determine approximat
  
 Zones are created based on varying modulation frequencies and will be dependent on characteristics of the IR receiver. 
 
+![Zone Scanning using Processing.org](https://github.com/robotmaker/IRCF360-Shield/blob/master/images/ZoneScanSketch.JPG)
